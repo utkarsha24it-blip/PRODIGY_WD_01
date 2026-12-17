@@ -4,7 +4,7 @@ This HTML file is a **complete front-end structure of a modern artisan bakery we
 
 Here’s a clear explanation of each part:
 
----
+
 
 ## 🔷 1. Document Setup (Head Section)
 
